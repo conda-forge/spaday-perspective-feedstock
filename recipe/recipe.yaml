@@ -1,5 +1,5 @@
 context:
-  version: "0.11.0"
+  version: "0.12.0"
 
 package:
   name: spaday-perspective
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-perspective/spaday_perspective-${{ version }}.tar.gz
-  sha256: bf988b94401104822d4eeb4113cb51a880ec210646641cd344735de4f3ce3192
+  sha256: 2829e830bbceadc714b27ca1d1dd3daf90c4a571bd6f1e51e0be2aafea52a93d
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
     - hatch-js
   run:
     - python >=${{ python_min }}
-    - perspective >=5.12,<5.13
+    - perspective >=5.13,<5.14
     - spaday >=0.8.2,<1.0
 
 tests:
